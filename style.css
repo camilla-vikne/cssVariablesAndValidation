@@ -1,0 +1,48 @@
+/*
+header h1
+main section #variable-section-1 #variable-section-2
+p  #second-paragraph
+*/
+:root{
+    --purple-bg-color: #4A4E69;
+    --header-bg-color:#9A8C98; 
+    --main-bg-color:#C9ADA7;
+    --section-1-bg-color: black;
+    --font-color:#22223B; 
+    --header-font-size: 40px;
+    --para-font-size: 18px;
+    --thin-line: 2px;
+    --big-line: 6px;
+}
+
+body{
+    background-color: var(--purple-bg-color);
+}
+header{
+    background-color: var(--header-bg-color);
+    border: var(--thin-line) solid var(--main-bg-color);
+}
+main{
+    background-color: var(--main-bg-color);
+    border: var(--font-color) dotted var(--big-line);
+}
+#variable-section-1{
+    --main-bg-color: #F2E9E4;
+    background-color: var(--main-bg-color);
+}
+#variable-section-2{
+    background-color: var(--header-bg-color);
+}
+p, h1{
+    color: var(--font-color);
+}
+p{
+    font-size: var(--para-font-size);
+}
+h1{
+    --header-font-size: 100px;
+    font-size: var(--header-font-size);
+}
+ #second-paragraph{
+    font-size: var(--header-font-size);
+ }
